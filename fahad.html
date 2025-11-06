@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Periodic Table</title>
+<style>
+    body {
+        background-color: #111;
+        color: #fff;
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+
+    h1 {
+        margin: 20px 0;
+    }
+
+    .table {
+        display: grid;
+        grid-template-columns: repeat(18, 50px);
+        gap: 5px;
+        justify-content: center;
+        margin: 20px auto;
+    }
+
+    .element {
+        border-radius: 5px;
+        padding: 8px;
+        font-size: 14px;
+        font-weight: bold;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 50px;
+    }
+
+    /* Color categories */
+    .lightblue { background-color: #02a0c8; }   /* Alkali metals */
+    .blue { background-color: #2d66f5; }        /* Alkaline earth metals */
+    .purple { background-color: #b55ce7; }      /* Transition metals */
+    .red { background-color: #e13b4c; }         /* Transition metals (deep red) */
+    .orange { background-color: #f1a147; }      /* Metalloids */
+    .yellow { background-color: #f8cc3d; }      /* Nonmetals */
+    .green { background-color: #3cc15c; }       /* Halogens */
+    .teal { background-color: #3cc1b7; }        /* Noble gases */
+    .darkblue { background-color: #233c7b; }    /* Lanthanides & Actinides */
+
+    /* Empty spaces */
+    .blank {
+        background: transparent;
+        pointer-events: none;
+    }
+
+    .legend {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .legend div {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .legend span {
+        width: 20px;
+        height: 20px;
+        display: inline-block;
+        border-radius: 4px;
+    }
+</style>
+</head>
+<body>
+
+
+
+<div class="table">
+    <!-- Row 1 -->
+    <div class="element lightblue">H</div>
+    <div class="blank" style="grid-column: span 16;"></div>
+    <div class="element teal">He</div>
+
+    <!-- Row 2 -->
+    <div class="element blue">Li</div>
+    <div class="element blue">Be</div>
+    <div class="blank" style="grid-column: span 10;"></div>
+    <div class="element orange">B</div>
+    <div class="element yellow">C</div>
+    <div class="element yellow">N</div>
+    <div class="element yellow">O</div>
+    <div class="element green">F</div>
+    <div class="element teal">Ne</div>
+
+    <!-- Row 3 -->
+    <div class="element blue">Na</div>
+    <div class="element blue">Mg</div>
+    <div class="blank" style="grid-column: span 10;"></div>
+    <div class="element orange">Al</div>
+    <div class="element yellow">Si</div>
+    <div class="element yellow">P</div>
+    <div class="element yellow">S</div>
+    <div class="element green">Cl</div>
+    <div class="element teal">Ar</div>
+
+    <!-- Row 4 -->
+    <div class="element blue">K</div>
+    <div class="element blue">Ca</div>
+    <div class="element purple">Sc</div>
+    <div class="element red">Ti</div>
+    <div class="element red">V</div>
+    <div class="element red">Cr</div>
+    <div class="element red">Mn</div>
+    <div class="element red">Fe</div>
+    <div class="element red">Co</div>
+    <div class="element red">Ni</div>
+    <div class="element red">Cu</div>
+    <div class="element red">Zn</div>
+    <div class="element orange">Ga</div>
+    <div class="element yellow">Ge</div>
+    <div class="element yellow">As</div>
+    <div class="element yellow">Se</div>
+    <div class="element green">Br</div>
+    <div class="element teal">Kr</div>
+
+    <!-- Lanthanides -->
+    <div class="blank" style="grid-column: span 2;"></div>
+    <div class="element darkblue">La*</div>
+    <div class="element darkblue">Ce</div>
+    <div class="element darkblue">Pr</div>
+    <div class="element darkblue">Nd</div>
+    <div class="element darkblue">Pm</div>
+    <div class="element darkblue">Sm</div>
+    <div class="element darkblue">Eu</div>
+    <div class="element darkblue">Gd</div>
+    <div class="element darkblue">Tb</div>
+    <div class="element darkblue">Dy</div>
+    <div class="element darkblue">Ho</div>
+    <div class="element darkblue">Er</div>
+    <div class="element darkblue">Tm</div>
+    <div class="element darkblue">Yb</div>
+    <div class="element darkblue">Lu</div>
+
+    <!-- Actinides -->
+    <div class="blank" style="grid-column: span 2;"></div>
+    <div class="element darkblue">Ac**</div>
+    <div class="element darkblue">Th</div>
+    <div class="element darkblue">Pa</div>
+    <div class="element darkblue">U</div>
+    <div class="element darkblue">Np</div>
+    <div class="element darkblue">Pu</div>
+    <div class="element darkblue">Am</div>
+    <div class="element darkblue">Cm</div>
+    <div class="element darkblue">Bk</div>
+    <div class="element darkblue">Cf</div>
+    <div class="element darkblue">Es</div>
+    <div class="element darkblue">Fm</div>
+    <div class="element darkblue">Md</div>
+    <div class="element darkblue">No</div>
+    <div class="element darkblue">Lr</div>
+</div>
+
+<div class="legend">
+    <div><span></span>
+    <div><span ></span> 
+    <div><span></span> 
+    <div><span ></span> 
+    <div><span ></span>
+    <div><span ></span> 
+    <div><span ></span> 
+    <div><span ></span>
+
+
+</body>
+</html>
